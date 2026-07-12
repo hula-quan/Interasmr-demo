@@ -125,6 +125,12 @@
       border-top: 2px solid #d8e0ea;
     }
 
+    tr.inference-ft-row th,
+    tr.inference-ft-row td.model-col,
+    tr.benchmark-ft-row td.aqa-model-name {
+      border-top: 2px solid #d8e0ea;
+    }
+
     .ci-interval {
       display: block;
       font-size: 0.78em;
@@ -438,7 +444,8 @@
     <h3>SVO-AQA Multiple-Choice Examples</h3>
     <div class="note">
       Six SVO-AQA items (2 per task). Reference audio answers correctly; each row aligns one model&rsquo;s
-      audio with its multiple-choice prediction. Object-material cases highlight <strong>foam solid</strong>
+      audio with its multiple-choice prediction. Four finetuned backbones use the matched test-time protocol
+      from the supplementary material. Object-material cases highlight <strong>foam solid</strong>
       confusion; subject-material and verb cases show additional failure modes on generated audio.
     </div>
     <div id="benchmark-samples"></div>
@@ -536,9 +543,17 @@
         ])
       );
 
+      let seenFt = false;
       (sample.routes || []).forEach((route) => {
+        const ftDivider = route.ft && !seenFt;
+        if (route.ft) seenFt = true;
         const suffix = route.correct ? " ✓" : " ✗";
-        const row = el("tr", { className: route.correct ? "route-correct" : "route-wrong" });
+        const row = el("tr", {
+          className: [
+            route.correct ? "route-correct" : "route-wrong",
+            ftDivider ? "benchmark-ft-row" : "",
+          ].filter(Boolean).join(" "),
+        });
         row.appendChild(el("td", { className: "aqa-model-name", text: route.label }));
         const audioCell = el("td", { className: "aqa-audio-cell" });
         if (route.audio) {

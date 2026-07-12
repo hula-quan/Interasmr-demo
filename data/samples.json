@@ -29,6 +29,63 @@
       "label": "UniFlow-Audio"
     }
   ],
+  "benchmark_models": [
+    {
+      "id": "groundtruth",
+      "label": "Reference audio",
+      "ft": false
+    },
+    {
+      "id": "audioldm_original",
+      "label": "AudioLDM",
+      "ft": false
+    },
+    {
+      "id": "audioldm2_original",
+      "label": "AudioLDM2",
+      "ft": false
+    },
+    {
+      "id": "stable-audio-open_original",
+      "label": "Stable Audio Open",
+      "ft": false
+    },
+    {
+      "id": "stable_audio_3",
+      "label": "Stable Audio 3",
+      "ft": false
+    },
+    {
+      "id": "tango2_original",
+      "label": "Tango2",
+      "ft": false
+    },
+    {
+      "id": "uniflow-audio_original",
+      "label": "UniFlow-Audio",
+      "ft": false
+    },
+    {
+      "id": "audioldm_finetuned",
+      "label": "AudioLDM (FT)",
+      "ft": true
+    },
+    {
+      "id": "sa3_lora",
+      "label": "Stable Audio 3 (FT)",
+      "ft": true
+    },
+    {
+      "id": "tango2_finetune",
+      "label": "Tango2 (FT)",
+      "ft": true
+    },
+    {
+      "id": "uniflow-audio_finetune",
+      "label": "UniFlow-Audio (FT)",
+      "ft": true
+    }
+  ],
   "benchmark_samples": [
     {
       "id": "bRctq9rRHI4_4419p614693877551_4532p437369614512",
@@ -66,49 +123,88 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm_original",
           "label": "AudioLDM",
           "audio": "assets/audio/benchmark/audioldm_original/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "audioldm2_original",
           "label": "AudioLDM2",
           "audio": "assets/audio/benchmark/audioldm2_original/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable-audio-open_original",
           "label": "Stable Audio Open",
           "audio": "assets/audio/benchmark/stable-audio-open_original/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable_audio_3",
           "label": "Stable Audio 3",
           "audio": "assets/audio/benchmark/stable_audio_3/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "tango2_original",
           "label": "Tango2",
           "audio": "assets/audio/benchmark/tango2_original/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "uniflow-audio_original",
           "label": "UniFlow-Audio",
           "audio": "assets/audio/benchmark/uniflow-audio_original/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
+        },
+        {
+          "id": "audioldm_finetuned",
+          "label": "AudioLDM (FT)",
+          "audio": "assets/audio/benchmark/audioldm_finetuned/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "sa3_lora",
+          "label": "Stable Audio 3 (FT)",
+          "audio": "assets/audio/benchmark/sa3_lora/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "tango2_finetune",
+          "label": "Tango2 (FT)",
+          "audio": "assets/audio/benchmark/tango2_finetune/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
+        },
+        {
+          "id": "uniflow-audio_finetune",
+          "label": "UniFlow-Audio (FT)",
+          "audio": "assets/audio/benchmark/uniflow-audio_finetune/bRctq9rRHI4_4419p614693877551_4532p437369614512.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
         }
       ]
     },
@@ -148,49 +244,88 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/UQIEsGQjVjU_366_603.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm_original",
           "label": "AudioLDM",
           "audio": "assets/audio/benchmark/audioldm_original/UQIEsGQjVjU_366_603.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm2_original",
           "label": "AudioLDM2",
           "audio": "assets/audio/benchmark/audioldm2_original/UQIEsGQjVjU_366_603.mp3",
           "pred": "C",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable-audio-open_original",
           "label": "Stable Audio Open",
           "audio": "assets/audio/benchmark/stable-audio-open_original/UQIEsGQjVjU_366_603.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable_audio_3",
           "label": "Stable Audio 3",
           "audio": "assets/audio/benchmark/stable_audio_3/UQIEsGQjVjU_366_603.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "tango2_original",
           "label": "Tango2",
           "audio": "assets/audio/benchmark/tango2_original/UQIEsGQjVjU_366_603.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "uniflow-audio_original",
           "label": "UniFlow-Audio",
           "audio": "assets/audio/benchmark/uniflow-audio_original/UQIEsGQjVjU_366_603.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
+        },
+        {
+          "id": "audioldm_finetuned",
+          "label": "AudioLDM (FT)",
+          "audio": "assets/audio/benchmark/audioldm_finetuned/UQIEsGQjVjU_366_603.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "sa3_lora",
+          "label": "Stable Audio 3 (FT)",
+          "audio": "assets/audio/benchmark/sa3_lora/UQIEsGQjVjU_366_603.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "tango2_finetune",
+          "label": "Tango2 (FT)",
+          "audio": "assets/audio/benchmark/tango2_finetune/UQIEsGQjVjU_366_603.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "uniflow-audio_finetune",
+          "label": "UniFlow-Audio (FT)",
+          "audio": "assets/audio/benchmark/uniflow-audio_finetune/UQIEsGQjVjU_366_603.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
         }
       ]
     },
@@ -230,49 +365,88 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/-3hxDkxuyD4_167_710.mp3",
           "pred": "C",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm_original",
           "label": "AudioLDM",
           "audio": "assets/audio/benchmark/audioldm_original/-3hxDkxuyD4_167_710.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "audioldm2_original",
           "label": "AudioLDM2",
           "audio": "assets/audio/benchmark/audioldm2_original/-3hxDkxuyD4_167_710.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable-audio-open_original",
           "label": "Stable Audio Open",
           "audio": "assets/audio/benchmark/stable-audio-open_original/-3hxDkxuyD4_167_710.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable_audio_3",
           "label": "Stable Audio 3",
           "audio": "assets/audio/benchmark/stable_audio_3/-3hxDkxuyD4_167_710.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "tango2_original",
           "label": "Tango2",
           "audio": "assets/audio/benchmark/tango2_original/-3hxDkxuyD4_167_710.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "uniflow-audio_original",
           "label": "UniFlow-Audio",
           "audio": "assets/audio/benchmark/uniflow-audio_original/-3hxDkxuyD4_167_710.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
+        },
+        {
+          "id": "audioldm_finetuned",
+          "label": "AudioLDM (FT)",
+          "audio": "assets/audio/benchmark/audioldm_finetuned/-3hxDkxuyD4_167_710.mp3",
+          "pred": "C",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "sa3_lora",
+          "label": "Stable Audio 3 (FT)",
+          "audio": "assets/audio/benchmark/sa3_lora/-3hxDkxuyD4_167_710.mp3",
+          "pred": "C",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "tango2_finetune",
+          "label": "Tango2 (FT)",
+          "audio": "assets/audio/benchmark/tango2_finetune/-3hxDkxuyD4_167_710.mp3",
+          "pred": "C",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "uniflow-audio_finetune",
+          "label": "UniFlow-Audio (FT)",
+          "audio": "assets/audio/benchmark/uniflow-audio_finetune/-3hxDkxuyD4_167_710.mp3",
+          "pred": "C",
+          "correct": true,
+          "ft": true
         }
       ]
     },
@@ -312,49 +486,88 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm_original",
           "label": "AudioLDM",
           "audio": "assets/audio/benchmark/audioldm_original/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "audioldm2_original",
           "label": "AudioLDM2",
           "audio": "assets/audio/benchmark/audioldm2_original/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable-audio-open_original",
           "label": "Stable Audio Open",
           "audio": "assets/audio/benchmark/stable-audio-open_original/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable_audio_3",
           "label": "Stable Audio 3",
           "audio": "assets/audio/benchmark/stable_audio_3/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "tango2_original",
           "label": "Tango2",
           "audio": "assets/audio/benchmark/tango2_original/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "uniflow-audio_original",
           "label": "UniFlow-Audio",
           "audio": "assets/audio/benchmark/uniflow-audio_original/1UjpdWk1q6A_3533_3863.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
+        },
+        {
+          "id": "audioldm_finetuned",
+          "label": "AudioLDM (FT)",
+          "audio": "assets/audio/benchmark/audioldm_finetuned/1UjpdWk1q6A_3533_3863.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
+        },
+        {
+          "id": "sa3_lora",
+          "label": "Stable Audio 3 (FT)",
+          "audio": "assets/audio/benchmark/sa3_lora/1UjpdWk1q6A_3533_3863.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
+        },
+        {
+          "id": "tango2_finetune",
+          "label": "Tango2 (FT)",
+          "audio": "assets/audio/benchmark/tango2_finetune/1UjpdWk1q6A_3533_3863.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
+        },
+        {
+          "id": "uniflow-audio_finetune",
+          "label": "UniFlow-Audio (FT)",
+          "audio": "assets/audio/benchmark/uniflow-audio_finetune/1UjpdWk1q6A_3533_3863.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
         }
       ]
     },
@@ -398,49 +611,88 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/sHLvsboM8I4_195_199.mp3",
           "pred": "C",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm_original",
           "label": "AudioLDM",
           "audio": "assets/audio/benchmark/audioldm_original/sHLvsboM8I4_195_199.mp3",
           "pred": "B",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "audioldm2_original",
           "label": "AudioLDM2",
           "audio": "assets/audio/benchmark/audioldm2_original/sHLvsboM8I4_195_199.mp3",
           "pred": "B",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable-audio-open_original",
           "label": "Stable Audio Open",
           "audio": "assets/audio/benchmark/stable-audio-open_original/sHLvsboM8I4_195_199.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable_audio_3",
           "label": "Stable Audio 3",
           "audio": "assets/audio/benchmark/stable_audio_3/sHLvsboM8I4_195_199.mp3",
           "pred": "B",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "tango2_original",
           "label": "Tango2",
           "audio": "assets/audio/benchmark/tango2_original/sHLvsboM8I4_195_199.mp3",
           "pred": "C",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "uniflow-audio_original",
           "label": "UniFlow-Audio",
           "audio": "assets/audio/benchmark/uniflow-audio_original/sHLvsboM8I4_195_199.mp3",
           "pred": "B",
-          "correct": false
+          "correct": false,
+          "ft": false
+        },
+        {
+          "id": "audioldm_finetuned",
+          "label": "AudioLDM (FT)",
+          "audio": "assets/audio/benchmark/audioldm_finetuned/sHLvsboM8I4_195_199.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
+        },
+        {
+          "id": "sa3_lora",
+          "label": "Stable Audio 3 (FT)",
+          "audio": "assets/audio/benchmark/sa3_lora/sHLvsboM8I4_195_199.mp3",
+          "pred": "C",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "tango2_finetune",
+          "label": "Tango2 (FT)",
+          "audio": "assets/audio/benchmark/tango2_finetune/sHLvsboM8I4_195_199.mp3",
+          "pred": "B",
+          "correct": false,
+          "ft": true
+        },
+        {
+          "id": "uniflow-audio_finetune",
+          "label": "UniFlow-Audio (FT)",
+          "audio": "assets/audio/benchmark/uniflow-audio_finetune/sHLvsboM8I4_195_199.mp3",
+          "pred": "C",
+          "correct": true,
+          "ft": true
         }
       ]
     },
@@ -484,49 +736,88 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/2NnjZFbCxG0_757_988.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm_original",
           "label": "AudioLDM",
           "audio": "assets/audio/benchmark/audioldm_original/2NnjZFbCxG0_757_988.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "audioldm2_original",
           "label": "AudioLDM2",
           "audio": "assets/audio/benchmark/audioldm2_original/2NnjZFbCxG0_757_988.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "stable-audio-open_original",
           "label": "Stable Audio Open",
           "audio": "assets/audio/benchmark/stable-audio-open_original/2NnjZFbCxG0_757_988.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "stable_audio_3",
           "label": "Stable Audio 3",
           "audio": "assets/audio/benchmark/stable_audio_3/2NnjZFbCxG0_757_988.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
         },
         {
           "id": "tango2_original",
           "label": "Tango2",
           "audio": "assets/audio/benchmark/tango2_original/2NnjZFbCxG0_757_988.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         },
         {
           "id": "uniflow-audio_original",
           "label": "UniFlow-Audio",
           "audio": "assets/audio/benchmark/uniflow-audio_original/2NnjZFbCxG0_757_988.mp3",
           "pred": "B",
-          "correct": true
+          "correct": true,
+          "ft": false
+        },
+        {
+          "id": "audioldm_finetuned",
+          "label": "AudioLDM (FT)",
+          "audio": "assets/audio/benchmark/audioldm_finetuned/2NnjZFbCxG0_757_988.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "sa3_lora",
+          "label": "Stable Audio 3 (FT)",
+          "audio": "assets/audio/benchmark/sa3_lora/2NnjZFbCxG0_757_988.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "tango2_finetune",
+          "label": "Tango2 (FT)",
+          "audio": "assets/audio/benchmark/tango2_finetune/2NnjZFbCxG0_757_988.mp3",
+          "pred": "B",
+          "correct": true,
+          "ft": true
+        },
+        {
+          "id": "uniflow-audio_finetune",
+          "label": "UniFlow-Audio (FT)",
+          "audio": "assets/audio/benchmark/uniflow-audio_finetune/2NnjZFbCxG0_757_988.mp3",
+          "pred": "A",
+          "correct": false,
+          "ft": true
         }
       ]
     }
@@ -572,7 +863,8 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/9JeGUYyc85c_1863_2211.mp3",
           "pred": "A",
-          "correct": false
+          "correct": false,
+          "ft": false
         }
       ]
     },
@@ -612,7 +904,8 @@
           "label": "Reference audio",
           "audio": "assets/audio/benchmark/groundtruth/JIoaZT0_jBo_396_415.mp3",
           "pred": "D",
-          "correct": false
+          "correct": false,
+          "ft": false
         }
       ]
     }
