@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TriggerASMR Demo</title>
+  <title>DeepASMR-NSpeech Demo</title>
   <style>
     @import url("https://fonts.googleapis.com/css2?family=Google+Sans:wght@300;400;500;600;700&display=swap");
 
@@ -408,19 +408,19 @@
 </head>
 <body>
   <div class="content">
-    <h1>TriggerASMR: A Fine-Grained Benchmark for Non-Speech ASMR Generation</h1>
+    <h1>DeepASMR-NSpeech: A Fine-Grained Benchmark for Non-Speech ASMR Generation</h1>
     <p class="subtitle">taxonomy · overview · evaluation</p>
 
     <h2>Abstract</h2>
     <p>
-      We introduce <strong>TriggerASMR</strong>, a benchmark designed to support text-to-audio generation research in the largely underexplored domain of non-speech ASMR. TriggerASMR contains 73,829 ten-second clips totaling 202.6 hours and represents each sound-producing interaction using a structured Subject–Verb–Object schema. Its closed verb vocabulary comprises 37 fine-grained actions grouped into 18 superclasses, while subjects and objects are described using open-set material–entity expressions.
+      We introduce <strong>DeepASMR-NSpeech</strong>, a benchmark designed to support text-to-audio generation research in the largely underexplored domain of non-speech ASMR. DeepASMR-NSpeech contains 73,829 ten-second clips totaling 202.6 hours and represents each sound-producing interaction using a structured Subject–Verb–Object schema. Its closed verb vocabulary comprises 37 fine-grained actions grouped into 18 superclasses, while subjects and objects are described using open-set material–entity expressions.
       We further introduce <strong>SVO-AQA</strong>, a human-validated multiple-choice benchmark that separately evaluates interaction verbs, subject materials, and object materials, providing finer-grained diagnostics than conventional distributional and caption-level metrics. Listening tests are also used to assess overall generation quality and ASMR comfort.
-      Zero-shot evaluation of six representative text-to-audio models reveals a pronounced domain gap between AudioCaps and TriggerASMR, showing that performance on general environmental audio does not reliably transfer to non-speech ASMR. Generated clips preserve interaction verbs more consistently than subject and object materials, indicating that material-dependent acoustic modeling remains a major limitation. Human evaluations further reveal substantial gaps from reference recordings in both semantic alignment and listening comfort. These results show that current TTA systems are inadequate for fine-grained ASMR generation and establish TriggerASMR as an important benchmark for advancing interaction-aware and material-faithful audio generation.
+      Zero-shot evaluation of six representative text-to-audio models reveals a pronounced domain gap between AudioCaps and DeepASMR-NSpeech, showing that performance on general environmental audio does not reliably transfer to non-speech ASMR. Generated clips preserve interaction verbs more consistently than subject and object materials, indicating that material-dependent acoustic modeling remains a major limitation. Human evaluations further reveal substantial gaps from reference recordings in both semantic alignment and listening comfort. These results show that current TTA systems are inadequate for fine-grained ASMR generation and establish DeepASMR-NSpeech as an important benchmark for advancing interaction-aware and material-faithful audio generation.
     </p>
 
     <h2>Taxonomy</h2>
     <p>
-      TriggerASMR uses mechanism-driven verb superclasses (left) and twelve material superclasses
+      DeepASMR-NSpeech uses mechanism-driven verb superclasses (left) and twelve material superclasses
       (right). Verbs branch from each superclass box tail. <em>Clay</em> denotes wet sticky modeling
       pack; <em>foam solid</em> is expanded polymer foam (e.g., floral foam crush), distinct from
       <em>foam lather</em> (wet shaving foam).
